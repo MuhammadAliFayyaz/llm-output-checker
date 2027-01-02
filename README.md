@@ -73,3 +73,11 @@ This is format validation only. It does not verify factual accuracy, whether a s
 Paste a response with a missing answer and predict the result. Then try adding a field such as `needs_follow_up` and checking that it is a Boolean. Explain each check before changing it.
 
 **Learning note:** Code and tests are AI-assisted study examples, not professional work experience.
+
+## Day 02 — Prompt Request Builder
+
+Build the request before checking the response. Run `python prompt_builder.py`
+to create a JSON-format prompt locally, without an LLM or API key.
+See the [Day 02 beginner guide](docs/day-02-prompt-request-builder.md) for
+examples, limitations, testing, and practice. The full test suite now includes
+both Day 01 and Day 02 tests.
